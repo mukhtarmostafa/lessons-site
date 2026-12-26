@@ -13666,7 +13666,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       resultFail: (s) => `\u062C\u0627\u0648\u0628\u062A \u0635\u062D ${digits(s)} \u0645\u0646 5 \u2014 \u0645\u062D\u062A\u0627\u062C 3 \u0639\u0634\u0627\u0646 \u062A\u0646\u062C\u062D. \u062C\u0631\u0651\u0628 \u062A\u0627\u0646\u064A.`,
       retry: "\u062C\u0631\u0651\u0628 \u062A\u0627\u0646\u064A",
       backHome: "\u0631\u062C\u0648\u0639 \u0644\u0644\u0645\u0633\u0627\u0631",
-      footerNote: "\u0627\u0644\u062A\u0642\u062F\u0645 \u0647\u0646\u0627 \u062A\u062C\u0631\u064A\u0628\u064A: \u0628\u064A\u062A\u062D\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0644\u064A \u0628\u062A\u0641\u062A\u062D \u0645\u0646\u0647\u060C \u0648\u0644\u0648 \u0641\u062A\u062D\u062A \u0627\u0644\u0644\u064A\u0646\u0643 \u0645\u0646 \u063A\u064A\u0631 \u062A\u0633\u062C\u064A\u0644\u060C \u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u0631\u062C\u0639 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644 \u0628\u0639\u062F \u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629.",
+      footerNote: "\u0646\u0633\u062E\u0629 \u062A\u062C\u0631\u064A\u0628\u064A\u0629 \u2014 \u062D\u0641\u0638 \u0627\u0644\u062A\u0642\u062F\u0645 \u0647\u064A\u064A\u062C\u064A \u0642\u0631\u064A\u0628",
       langNote: "\u0627\u0644\u0648\u0627\u062C\u0647\u0629 \u0628\u062A\u062A\u0642\u0644\u0628 \u0639\u0631\u0628\u064A \u0648\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u060C \u0648\u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u0643\u0644\u0647 \u0645\u0639\u0627\u0647\u0627.",
       trackNote: "\u0643\u0644 \u0645\u0633\u0627\u0631 \u0628\u064A\u062A\u062D\u0641\u0638 \u0644\u0648\u062D\u062F\u0647: \u062A\u0642\u062F\u0651\u0645\u0643 \u0641\u064A \u0627\u0644\u0628\u0631\u0645\u062C\u0629 \u0645\u0634 \u0628\u064A\u062A\u0623\u062B\u0631 \u0628\u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A \u0648\u0627\u0644\u0639\u0643\u0633."
     },
@@ -13761,7 +13761,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       resultFail: (s) => `You got ${s} of 5 \u2014 you need 3 to pass. Try again.`,
       retry: "Try again",
       backHome: "Back to the path",
-      footerNote: "Progress here is a demo: it is kept on the device you open this from, and if you open the link without signing in, progress starts over after a page refresh.",
+      footerNote: "Preview version \u2014 saving progress is coming soon.",
       langNote: "The whole interface switches between Arabic and English.",
       trackNote: "Each path keeps its own progress: your programming progress is not affected by English, or the other way round."
     }
@@ -14484,7 +14484,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         `quiz-${quizLevel.id}`
       ),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("footer", { className: "lp-footer", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "lp-saved", children: saved.ready ? saved.message : "\u2026" }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "lp-footer-note", children: copy.footerNote }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "lp-footer-note", children: copy.langNote })
       ] })
