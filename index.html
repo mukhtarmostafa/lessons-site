@@ -6,6 +6,23 @@
     <meta name="color-scheme" content="light" />
     <title>تعلّم البرمجة من الصفر</title>
     <link rel="stylesheet" href="main.css" />
+    <script>
+      // Standalone shim for the route bridge the app expects from its host.
+      window.instinctFile = {
+        initialRoute: location.hash.slice(1) || "/",
+        route: function (path) {
+          if (location.hash.slice(1) === path) return;
+          try {
+            history.replaceState(null, "", "#" + path);
+          } catch (e) {}
+        },
+      };
+      window.addEventListener("hashchange", function () {
+        window.dispatchEvent(
+          new CustomEvent("instinct-route", { detail: location.hash.slice(1) || "/" })
+        );
+      });
+    </script>
   </head>
   <body>
     <div id="root"></div>
